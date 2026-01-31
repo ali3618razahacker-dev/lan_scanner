@@ -35,5 +35,5 @@ for ip_ in ip_list:
         print(f"[*] {ip_} is online...")
         # time.sleep(0.001)
     else:
-        print(f"[*] {ip_} failed")
+        pass
         # print(ip_, "is OFFLINE")
